@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1781449392965,
+    "userId": 1781449354611,
+    "username": "Paf",
+    "items": [
+      {
+        "id": 1,
+        "name": "Классический Мохито",
+        "price": 150,
+        "category": "lemonade",
+        "image": "https://placehold.co",
+        "qty": 1
+      },
+      {
+        "id": 3,
+        "name": "Гренки с чесноком",
+        "price": 120,
+        "category": "snacks",
+        "image": "https://placehold.co",
+        "qty": 1
+      }
+    ],
+    "totalPrice": 320,
+    "tips": 50,
+    "status": "Доставлен",
+    "createdAt": 1781449392965,
+    "deliveryMinutes": 30
+  },
+  {
+    "id": 1781449708298,
+    "userId": 1781449354611,
+    "username": "Paf",
+    "items": [
+      {
+        "id": 2,
+        "name": "Лимонад Клубника-Базилик",
+        "price": 170,
+        "category": "lemonade",
+        "image": "https://placehold.co",
+        "qty": 1
+      }
+    ],
+    "totalPrice": 153,
+    "tips": 0,
+    "status": "Доставлен",
+    "createdAt": 1781449708298,
+    "deliveryMinutes": 30
+  },
+  {
+    "id": 1781450035700,
+    "userId": 1781449354611,
+    "username": "Paf",
+    "items": [
+      {
+        "cartId": "2-1.5 л",
+        "id": 2,
+        "name": "Клубника-Базилик (1.5 л)",
+        "price": 430,
+        "qty": 1
+      },
+      {
+        "cartId": "3-0.5 л",
+        "id": 3,
+        "name": "Тархун Домашний (0.5 л)",
+        "price": 140,
+        "qty": 1
+      },
+      {
+        "cartId": "9-100 г",
+        "id": 9,
+        "name": "Арахис в глазури (100 г)",
+        "price": 90,
+        "qty": 1
+      },
+      {
+        "cartId": "10-150 г",
+        "id": 10,
+        "name": "Сырные палочки (150 г)",
+        "price": 180,
+        "qty": 1
+      }
+    ],
+    "totalPrice": 420,
+    "tips": 0,
+    "status": "Доставлен",
+    "createdAt": 1781450035700,
+    "deliveryMinutes": 30
+  },
+  {
+    "id": 1781452167018,
+    "userId": 1781449354611,
+    "username": "Paf",
+    "items": [
+      {
+        "cartId": "2-1.5 л",
+        "id": 2,
+        "name": "Клубника-Базилик (1.5 л)",
+        "price": 430,
+        "qty": 1
+      },
+      {
+        "cartId": "1-0.5 л",
+        "id": 1,
+        "name": "Классический Мохито (0.5 л)",
+        "price": 150,
+        "qty": 1
+      },
+      {
+        "cartId": "3-0.5 л",
+        "id": 3,
+        "name": "Тархун Домашний (0.5 л)",
+        "price": 140,
+        "qty": 1
+      }
+    ],
+    "totalPrice": 648,
+    "tips": 0,
+    "status": "Доставлен",
+    "createdAt": 1781452167018,
+    "deliveryMinutes": 30
+  },
+  {
+    "id": 1781527081375,
+    "userId": 1781526771694,
+    "username": "Kira",
+    "items": [
+      {
+        "cartId": "1-1.5 л",
+        "id": 1,
+        "name": "Классический Мохито (1.5 л)",
+        "price": 390,
+        "qty": 2
+      },
+      {
+        "cartId": "2-1.5 л",
+        "id": 2,
+        "name": "Клубника-Базилик (1.5 л)",
+        "price": 430,
+        "qty": 2
+      },
+      {
+        "cartId": "3-1.5 л",
+        "id": 3,
+        "name": "Тархун Домашний (1.5 л)",
+        "price": 360,
+        "qty": 2
+      },
+      {
+        "cartId": "11-240 г",
+        "id": 11,
+        "name": "Кольца кальмара (240 г)",
+        "price": 380,
+        "qty": 1
+      },
+      {
+        "cartId": "12-300 г",
+        "id": 12,
+        "name": "Картофельные дольки (300 г)",
+        "price": 220,
+        "qty": 1
+      },
+      {
+        "cartId": "13-12 шт",
+        "id": 13,
+        "name": "Куриные наггетсы (12 шт)",
+        "price": 270,
+        "qty": 1
+      }
+    ],
+    "totalPrice": 2734,
+    "tips": 150,
+    "status": "В пути",
+    "createdAt": 1781527081375,
+    "deliveryMinutes": 30
+  }
+]

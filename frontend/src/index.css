@@ -1,0 +1,404 @@
+/* ==========================================================================
+   1. ПЕРЕМЕННЫЕ И БАЗОВЫЕ СТИЛИ
+   ========================================================================== */
+   :root {
+    --primary: #b91c1c;        /* Насыщенный красный цвет бренда */
+    --primary-hover: #991b1b;  /* Темно-красный при наведении */
+    --bg-main: #fdfdfd;        /* Чистый, слегка матовый белый фон сайта */
+    --bg-card: #ffffff;        /* Белоснежный фон для карточек и блоков */
+    --text-main: #1a1a1a;      /* Контрастный темный цвет текста */
+    --text-muted: #64748b;     /* Серый цвет для описаний и подзаголовков */
+    --accent-green: #16a34a;   /* Спокойный зеленый только для цен и чека */
+    --border-light: #e2e8f0;   /* Светлая граница для разделения блоков */
+    --radius: 12px;            /* Мягкое современное скругление углов */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.02);
+    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+    --shadow-lg: 0 20px 25px -5px rgba(185, 28, 28, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  .app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .main-content {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  
+  /* ==========================================================================
+     2. КНОПКИ, ПОЛЯ ВВОДА И СЕЛЕКТЫ
+     ========================================================================== */
+  button {
+    background-color: var(--primary);
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  button:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(185, 28, 28, 0.25);
+  }
+  
+  button:active {
+    transform: translateY(0);
+  }
+  
+  input, select {
+    padding: 10px 14px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius);
+    outline: none;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: var(--text-main);
+    transition: var(--transition);
+  }
+  
+  input:focus, select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.15);
+  }
+  
+  /* ==========================================================================
+     3. ШАПКА САЙТА (HEADER)
+     ========================================================================== */
+  .site-header {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-light);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .header-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+  }
+  
+  .header-logo:hover {
+    transform: scale(1.02);
+  }
+  
+  .header-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .nav-link {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: var(--radius);
+    transition: var(--transition);
+    font-size: 14px;
+  }
+  
+  .nav-link:hover {
+    color: var(--text-main);
+    background: rgba(0, 0, 0, 0.03);
+  }
+  
+  .nav-link.active {
+    color: #ffffff;
+    background: var(--primary);
+  }
+  
+  .cart-badge {
+    background: #ffffff;
+    color: var(--primary);
+    border-radius: 20px;
+    padding: 1px 6px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-left: 6px;
+  }
+  
+  .nav-link.active .cart-badge {
+    background: #ffffff;
+    color: var(--primary);
+  }
+  
+  /* Форма авторизации в шапке */
+  .auth-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .auth-input {
+    width: 120px;
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+  
+  .auth-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+  
+  .auth-actions button[type="submit"] {
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+  
+  .btn-toggle-auth {
+    background: none !important;
+    border: none !important;
+    color: var(--text-muted) !important;
+    font-size: 11px !important;
+    box-shadow: none !important;
+    transform: none !important;
+    padding: 0 !important;
+    text-decoration: underline;
+  }
+  
+  .btn-toggle-auth:hover {
+    color: var(--text-main) !important;
+  }
+  
+  .user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(0, 0, 0, 0.02);
+    padding: 6px 14px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-light);
+  }
+  
+  .user-name {
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  .btn-logout {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+  
+  .btn-logout:hover {
+    background-color: #fca5a5;
+    box-shadow: none;
+  }
+  
+  /* ==========================================================================
+     4. ГЛАВНАЯ СТРАНИЦА И КНОПКИ ГЕРОЯ
+     ========================================================================== */
+  .home-hero-container {
+    text-align: center;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* Находим и заменяем существующий класс .hero-icon на этот */
+.hero-icon {
+  font-size: 80px;
+  margin-bottom: 15px;
+  display: inline-block;
+  /* Подключаем плавную анимацию парения на 4 секунды */
+  animation: floatZeroG 4s ease-in-out infinite; 
+}
+
+/* Эффект невесомости: покачивание вверх-вниз с легким наклоном */
+@keyframes floatZeroG {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(3deg); /* Плавный подъем вверх */
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+  
+  .hero-title {
+    font-size: 54px;
+    color: var(--text-main);
+    font-weight: 900;
+    letter-spacing: 1px;
+    line-height: 1.1;
+  }
+  
+  .hero-slogan {
+    font-size: 22px;
+    color: var(--primary);
+    font-weight: 700;
+    margin-top: 10px;
+  }
+  
+  .hero-description {
+    font-size: 16px;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 25px auto 40px;
+    line-height: 1.6;
+  }
+  
+  .hero-buttons-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .btn-hero-primary {
+    background-color: var(--primary) !important;
+    color: #ffffff !important;
+    padding: 16px 36px !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    border-radius: var(--radius) !important;
+    box-shadow: 0 4px 6px rgba(185, 28, 28, 0.1) !important;
+  }
+  
+  .btn-hero-secondary {
+    background-color: #ffffff !important;
+    color: var(--text-main) !important;
+    padding: 16px 36px !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    border-radius: var(--radius) !important;
+    border: 2px solid var(--border-light) !important;
+  }
+  
+  .btn-hero-secondary:hover {
+    background-color: rgba(0, 0, 0, 0.02) !important;
+    border-color: #cbd5e1 !important;
+  }
+  
+  /* ==========================================================================
+     5. СЕТКА ТОВАРОВ И КАРТОЧКИ (КАТАЛОГ)
+     ========================================================================== */
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+  }
+  
+  .product-card {
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(0, 0, 0, 0.02);
+    transition: var(--transition);
+  }
+  
+  .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .product-price {
+    font-weight: 800;
+    font-size: 20px;
+    color: var(--accent-green) !important;
+  }
+  
+  /* ==========================================================================
+     6. СЛУЖЕБНЫЕ АНИМАЦИИ
+     ========================================================================== */
+  .animate-fade-in {
+    animation: fadeInFrame 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+  
+  @keyframes fadeInFrame {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Адаптивный дизайн для мобильных устройств */
+  @media (max-width: 850px) {
+    .header-container {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 15px;
+    }
+    .header-nav {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .auth-form {
+      justify-content: center;
+    }
+    .hero-buttons-group {
+      flex-direction: column;
+      width: 100%;
+      max-width: 300px;
+    }
+  }
+  
+  .product-card img {
+    width: 100%;
+    height: 200px;         /* Фиксированная высота для всех фото */
+    object-fit: cover;     /* Умное кадрирование картинки без искажения пропорций */
+    border-radius: calc(var(--radius) - 4px);
+    margin-bottom: 12px;
+    background-color: #f1f5f9;
+  }
+  

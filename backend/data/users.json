@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "username": "Admin",
+    "password": "Adminov2134",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "username": "user",
+    "password": "user123",
+    "role": "client"
+  },
+  {
+    "id": 1781448654072,
+    "username": "Diman",
+    "password": "506070",
+    "role": "client"
+  },
+  {
+    "id": 1781449354611,
+    "username": "Paf",
+    "password": "123456",
+    "role": "client"
+  },
+  {
+    "id": 1781452251947,
+    "username": "Ivan",
+    "password": "12345678",
+    "role": "client"
+  },
+  {
+    "id": 1781526456541,
+    "username": "Sasha",
+    "password": "12345678",
+    "role": "client"
+  },
+  {
+    "id": 1781526771694,
+    "username": "Kira",
+    "password": "qwewsfsxdvs",
+    "role": "client"
+  }
+]
